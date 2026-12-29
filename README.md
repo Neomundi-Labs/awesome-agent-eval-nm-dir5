@@ -82,6 +82,7 @@ Practices and disciplines for agent evaluation — the "how", not just the "what
 - **Three-role corpus tuning matrix** — Calibrate evaluation thresholds with a three-role scoring matrix; keep safety margin below the block threshold.
 - **Buried-constraint experiments** — Deliberately planted constraints to test whether an agent notices what it should.
 - **Forgetting-detection eval** — Test whether an agent remembers what it must remember across sessions (negative triggers: things that *should* happen but didn't).
+- **Agent autonomy prerequisites** — Durable principles, measurable goals, and empirical checking (`/design-principles`, `/project-goals`, `/empirical-research`) as the three dimensions of evaluating whether an agent can be trusted to act autonomously.
 
 ## Claude Code Skills Ecosystem
 
