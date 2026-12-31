@@ -1,5 +1,7 @@
 # Awesome Agent Eval
 
+[![Check Links](https://github.com/summersalt827/awesome-agent-eval/actions/workflows/check-links.yml/badge.svg)](https://github.com/summersalt827/awesome-agent-eval/actions/workflows/check-links.yml)
+
 > A curated, CI-checked list of **agent evaluation tools, benchmarks and methods** — everything you need to answer one question: *how do you know an AI agent is trustworthy?*
 
 AI agents are moving from demos to production. But how to evaluate AI agents is still an open problem: benchmarks are young, safety checks are scattered, and most teams ship agents with no measurable trust layer. This list curates agent evaluation tools, agent benchmarks, evaluation methodologies, and audit practices in one place.
