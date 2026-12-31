@@ -3,6 +3,7 @@
 
 Status handling:
   200-299        -> ok
+  401            -> ok (exists but gated/auth required)
   403/405/429    -> ok (bot-blocked but alive)
   connection err  -> dead
   everything else -> dead
@@ -37,7 +38,7 @@ def main():
     dead = []
     for u in urls:
         code = check(u)
-        status = "ok" if code and (code < 300 or code in (403, 405, 429)) else "DEAD"
+        status = "ok" if code and (code < 300 or code in (401, 403, 405, 429)) else "DEAD"
         if status == "DEAD":
             dead.append(u)
         print(f"{status:4} {code or '---':>3}  {u}")
